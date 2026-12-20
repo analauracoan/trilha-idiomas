@@ -1,0 +1,252 @@
+{
+ "id": "ja",
+ "name": "Japonês",
+ "exam": "JLPT",
+ "speech": "ja-JP",
+ "join": "",
+ "logo": "日",
+ "cjk": true,
+ "note": "O JLPT vai do N5 (iniciante) ao N1 (avançado). As metas de vocabulário são estimativas comuns, não números oficiais.",
+ "levels": [
+  {
+   "id": "n5",
+   "name": "N5",
+   "stage": "Iniciante",
+   "words": 800,
+   "desc": "Hiragana, katakana e cerca de 100 kanji básicos.",
+   "units": [
+    "Hiragana",
+    "Katakana",
+    "Partículas は, を, に",
+    "Números e horas"
+   ]
+  },
+  {
+   "id": "n4",
+   "name": "N4",
+   "stage": "Iniciante",
+   "words": 1500,
+   "desc": "Conversas cotidianas simples.",
+   "units": [
+    "Forma て",
+    "Forma ない",
+    "Comparações"
+   ]
+  },
+  {
+   "id": "n3",
+   "name": "N3",
+   "stage": "Intermediário",
+   "words": 3700,
+   "desc": "Textos do dia a dia e conversas em velocidade natural.",
+   "units": [
+    "Condicionais",
+    "Passiva",
+    "Keigo básico"
+   ]
+  },
+  {
+   "id": "n2",
+   "name": "N2",
+   "stage": "Intermediário",
+   "words": 6000,
+   "desc": "Jornais e situações profissionais.",
+   "units": [
+    "Keigo",
+    "Expressões formais"
+   ]
+  },
+  {
+   "id": "n1",
+   "name": "N1",
+   "stage": "Avançado",
+   "words": 10000,
+   "desc": "Textos complexos e abstratos.",
+   "units": [
+    "Leitura crítica",
+    "Gramática avançada"
+   ]
+  }
+ ],
+ "grammar": [
+  [
+   "n5",
+   "わたし___がくせいです。",
+   [
+    "は",
+    "を",
+    "に"
+   ],
+   0,
+   "は marca o tópico da frase."
+  ],
+  [
+   "n5",
+   "りんご___たべます。",
+   [
+    "を",
+    "は",
+    "で"
+   ],
+   0,
+   "を marca o objeto direto."
+  ],
+  [
+   "n5",
+   "がっこう___いきます。",
+   [
+    "へ",
+    "を",
+    "が"
+   ],
+   0,
+   "へ indica direção."
+  ],
+  [
+   "n4",
+   "雨が___、出かけません。",
+   [
+    "降ったら",
+    "降っても",
+    "降るのに"
+   ],
+   0,
+   "〜たら = se/quando."
+  ]
+ ],
+ "reading": [
+  {
+   "l": "n5",
+   "t": "わたし",
+   "x": "わたしはアナです。がくせいです。まいにちにほんごをべんきょうします。",
+   "tr": "Eu sou a Ana. Sou estudante. Estudo japonês todos os dias.",
+   "qs": [
+    [
+     "アナはなにをべんきょうしますか。",
+     [
+      "にほんご",
+      "えいご",
+      "すうがく"
+     ],
+     0
+    ]
+   ]
+  }
+ ],
+ "writing": [
+  [
+   "n5",
+   "Eu sou estudante.",
+   [
+    "わたしは",
+    "がくせい",
+    "です"
+   ]
+  ],
+  [
+   "n5",
+   "Como maçã.",
+   [
+    "りんごを",
+    "たべ",
+    "ます"
+   ]
+  ]
+ ],
+ "acts": {
+  "n5": [
+   "Escreva todo o hiragana de memória",
+   "Apresente-se: はじめまして、〜です"
+  ],
+  "n3": [
+   "Leia uma notícia do NHK Easy",
+   "Escreva um diário de 5 frases"
+  ]
+ },
+ "deck": [
+  {
+   "l": "n5",
+   "w": "水",
+   "r": "みず mizu",
+   "m": "água"
+  },
+  {
+   "l": "n5",
+   "w": "学生",
+   "r": "がくせい gakusei",
+   "m": "estudante"
+  },
+  {
+   "l": "n5",
+   "w": "食べる",
+   "r": "たべる taberu",
+   "m": "comer"
+  },
+  {
+   "l": "n5",
+   "w": "先生",
+   "r": "せんせい sensei",
+   "m": "professor(a)"
+  },
+  {
+   "l": "n5",
+   "w": "友達",
+   "r": "ともだち tomodachi",
+   "m": "amigo(a)"
+  },
+  {
+   "l": "n5",
+   "w": "今日",
+   "r": "きょう kyō",
+   "m": "hoje"
+  },
+  {
+   "l": "n5",
+   "w": "大きい",
+   "r": "おおきい ōkii",
+   "m": "grande"
+  },
+  {
+   "l": "n4",
+   "w": "旅行",
+   "r": "りょこう ryokō",
+   "m": "viagem"
+  },
+  {
+   "l": "n4",
+   "w": "準備",
+   "r": "じゅんび junbi",
+   "m": "preparação"
+  },
+  {
+   "l": "n3",
+   "w": "経験",
+   "r": "けいけん keiken",
+   "m": "experiência"
+  },
+  {
+   "l": "n3",
+   "w": "努力",
+   "r": "どりょく doryoku",
+   "m": "esforço"
+  },
+  {
+   "l": "n2",
+   "w": "環境",
+   "r": "かんきょう kankyō",
+   "m": "ambiente"
+  },
+  {
+   "l": "n2",
+   "w": "影響",
+   "r": "えいきょう eikyō",
+   "m": "influência"
+  },
+  {
+   "l": "n1",
+   "w": "把握",
+   "r": "はあく haaku",
+   "m": "compreender (uma situação)"
+  }
+ ]
+}

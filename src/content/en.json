@@ -1,0 +1,356 @@
+{
+ "id": "en",
+ "name": "Inglês",
+ "exam": "IELTS / TOEFL (QECR)",
+ "speech": "en-US",
+ "join": " ",
+ "logo": "En",
+ "note": "Trilha pelos níveis do Quadro Europeu (QECR). As faixas do IELTS são aproximadas e as metas de vocabulário são estimativas para planejamento.",
+ "levels": [
+  {
+   "id": "a1",
+   "name": "A1",
+   "stage": "Básico",
+   "words": 600,
+   "desc": "Frases simples sobre si e o cotidiano.",
+   "units": [
+    "Verb to be",
+    "Presente simples",
+    "Números e horas",
+    "Família"
+   ]
+  },
+  {
+   "id": "a2",
+   "name": "A2",
+   "stage": "Básico",
+   "words": 1200,
+   "desc": "Rotina, compras, passado simples.",
+   "units": [
+    "Passado simples",
+    "Comparativos",
+    "Compras",
+    "Viagens"
+   ]
+  },
+  {
+   "id": "b1",
+   "name": "B1",
+   "stage": "Independente",
+   "words": 2500,
+   "desc": "Experiências, opiniões e planos. IELTS ≈ 4,0–5,0.",
+   "units": [
+    "Present perfect",
+    "Condicionais 0 e 1",
+    "Opiniões",
+    "E-mails informais"
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "B2",
+   "stage": "Independente",
+   "words": 4000,
+   "desc": "Discussões e textos argumentativos. IELTS ≈ 5,5–6,5.",
+   "units": [
+    "Condicionais 2 e 3",
+    "Voz passiva",
+    "Redação argumentativa",
+    "Phrasal verbs"
+   ]
+  },
+  {
+   "id": "c1",
+   "name": "C1",
+   "stage": "Proficiente",
+   "words": 6500,
+   "desc": "Uso flexível em contexto acadêmico e profissional. IELTS ≈ 7,0–8,0.",
+   "units": [
+    "Inversão",
+    "Registro acadêmico",
+    "Collocations",
+    "Apresentações"
+   ]
+  },
+  {
+   "id": "c2",
+   "name": "C2",
+   "stage": "Proficiente",
+   "words": 9000,
+   "desc": "Domínio próximo ao nativo. IELTS ≈ 8,5–9,0.",
+   "units": [
+    "Nuance e estilo",
+    "Idioms",
+    "Leitura crítica"
+   ]
+  }
+ ],
+ "grammar": [
+  [
+   "a1",
+   "She ___ a teacher.",
+   [
+    "is",
+    "are",
+    "am"
+   ],
+   0,
+   "Terceira pessoa do singular usa is."
+  ],
+  [
+   "a2",
+   "I ___ to Paris last year.",
+   [
+    "went",
+    "go",
+    "have gone"
+   ],
+   0,
+   "Last year pede passado simples."
+  ],
+  [
+   "b1",
+   "If it rains, we ___ at home.",
+   [
+    "will stay",
+    "stayed",
+    "would stayed"
+   ],
+   0,
+   "Primeira condicional: if + presente, will + verbo."
+  ],
+  [
+   "b2",
+   "I wish I ___ more time.",
+   [
+    "had",
+    "have",
+    "will have"
+   ],
+   0,
+   "Wish + passado para desejos sobre o presente."
+  ],
+  [
+   "c1",
+   "Hardly ___ arrived when it started raining.",
+   [
+    "had we",
+    "we had",
+    "did we"
+   ],
+   0,
+   "Inversão após hardly: hardly had we…"
+  ]
+ ],
+ "reading": [
+  {
+   "l": "a1",
+   "t": "My day",
+   "x": "My name is Ana. I live in a small town. I work in an office and I study in the evening. I like coffee and music.",
+   "tr": "Meu nome é Ana. Moro numa cidade pequena. Trabalho num escritório e estudo à noite. Gosto de café e música.",
+   "qs": [
+    [
+     "Where does Ana work?",
+     [
+      "In an office",
+      "At a school",
+      "At home"
+     ],
+     0
+    ],
+    [
+     "When does she study?",
+     [
+      "In the evening",
+      "In the morning",
+      "At lunch"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "l": "b1",
+   "t": "Learning online",
+   "x": "Although many people prefer classes in person, online courses have improved a lot. They are flexible and usually cheaper, but students need discipline to achieve their goals.",
+   "tr": "Embora muitas pessoas prefiram aulas presenciais, os cursos online melhoraram muito. São flexíveis e geralmente mais baratos, mas exigem disciplina para atingir as metas.",
+   "qs": [
+    [
+     "What do online students need?",
+     [
+      "Discipline",
+      "A teacher",
+      "More money"
+     ],
+     0
+    ]
+   ]
+  }
+ ],
+ "writing": [
+  [
+   "a1",
+   "Eu sou estudante.",
+   [
+    "I",
+    "am",
+    "a",
+    "student"
+   ]
+  ],
+  [
+   "a2",
+   "Eu fui ao cinema ontem.",
+   [
+    "I",
+    "went",
+    "to",
+    "the",
+    "cinema",
+    "yesterday"
+   ]
+  ],
+  [
+   "b1",
+   "Eu nunca estive no Japão.",
+   [
+    "I",
+    "have",
+    "never",
+    "been",
+    "to",
+    "Japan"
+   ]
+  ]
+ ],
+ "acts": {
+  "a1": [
+   "Apresente-se em voz alta em 4 frases",
+   "Rotule 5 objetos da casa em inglês"
+  ],
+  "b1": [
+   "Grave 1 minuto contando uma viagem",
+   "Escreva um e-mail curto para um amigo"
+  ],
+  "b2": [
+   "Escreva 250 palavras opinativas (IELTS Task 2)",
+   "Responda a 3 perguntas do Speaking Part 3"
+  ],
+  "c1": [
+   "Resuma um artigo acadêmico em 150 palavras",
+   "Faça uma apresentação de 3 minutos"
+  ]
+ },
+ "deck": [
+  {
+   "l": "a1",
+   "w": "apple",
+   "r": "ˈæp.əl",
+   "m": "maçã"
+  },
+  {
+   "l": "a1",
+   "w": "house",
+   "r": "haʊs",
+   "m": "casa"
+  },
+  {
+   "l": "a1",
+   "w": "work",
+   "r": "wɜːk",
+   "m": "trabalhar, trabalho",
+   "ex": "I work in an office.",
+   "exm": "Eu trabalho num escritório."
+  },
+  {
+   "l": "a1",
+   "w": "friend",
+   "r": "frend",
+   "m": "amigo(a)"
+  },
+  {
+   "l": "a1",
+   "w": "today",
+   "r": "təˈdeɪ",
+   "m": "hoje"
+  },
+  {
+   "l": "a2",
+   "w": "already",
+   "r": "ɔːlˈred.i",
+   "m": "já"
+  },
+  {
+   "l": "a2",
+   "w": "borrow",
+   "r": "ˈbɒr.əʊ",
+   "m": "pegar emprestado"
+  },
+  {
+   "l": "a2",
+   "w": "cheap",
+   "r": "tʃiːp",
+   "m": "barato"
+  },
+  {
+   "l": "b1",
+   "w": "achieve",
+   "r": "əˈtʃiːv",
+   "m": "alcançar, conquistar"
+  },
+  {
+   "l": "b1",
+   "w": "although",
+   "r": "ɔːlˈðəʊ",
+   "m": "embora"
+  },
+  {
+   "l": "b1",
+   "w": "improve",
+   "r": "ɪmˈpruːv",
+   "m": "melhorar"
+  },
+  {
+   "l": "b1",
+   "w": "actually",
+   "r": "ˈæk.tʃu.ə.li",
+   "m": "na verdade"
+  },
+  {
+   "l": "b2",
+   "w": "nevertheless",
+   "r": "ˌnev.ə.ðəˈles",
+   "m": "no entanto"
+  },
+  {
+   "l": "b2",
+   "w": "thorough",
+   "r": "ˈθʌr.ə",
+   "m": "minucioso"
+  },
+  {
+   "l": "b2",
+   "w": "outcome",
+   "r": "ˈaʊt.kʌm",
+   "m": "resultado"
+  },
+  {
+   "l": "c1",
+   "w": "albeit",
+   "r": "ɔːlˈbiː.ɪt",
+   "m": "ainda que"
+  },
+  {
+   "l": "c1",
+   "w": "undermine",
+   "r": "ˌʌn.dəˈmaɪn",
+   "m": "minar, enfraquecer"
+  },
+  {
+   "l": "c2",
+   "w": "ubiquitous",
+   "r": "juːˈbɪk.wɪ.təs",
+   "m": "onipresente"
+  }
+ ]
+}

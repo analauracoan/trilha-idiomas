@@ -1,0 +1,259 @@
+{
+ "id": "es",
+ "name": "Espanhol",
+ "exam": "DELE / SIELE",
+ "speech": "es-ES",
+ "join": " ",
+ "logo": "Es",
+ "note": "Trilha pelos níveis do DELE (QECR). Atenção especial aos falsos cognatos com o português.",
+ "levels": [
+  {
+   "id": "a1",
+   "name": "A1",
+   "stage": "Básico",
+   "words": 600,
+   "desc": "Apresentações e necessidades imediatas.",
+   "units": [
+    "Ser e estar",
+    "Presente regular",
+    "Artigos e gênero"
+   ]
+  },
+  {
+   "id": "a2",
+   "name": "A2",
+   "stage": "Básico",
+   "words": 1200,
+   "desc": "Passado e situações do cotidiano.",
+   "units": [
+    "Pretérito indefinido",
+    "Falsos cognatos",
+    "Compras"
+   ]
+  },
+  {
+   "id": "b1",
+   "name": "B1",
+   "stage": "Independente",
+   "words": 2500,
+   "desc": "Opiniões, planos e subjuntivo inicial.",
+   "units": [
+    "Subjuntivo presente",
+    "Conectores",
+    "Cartas"
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "B2",
+   "stage": "Independente",
+   "words": 4000,
+   "desc": "Argumentação e textos complexos.",
+   "units": [
+    "Condicional",
+    "Subjuntivo imperfeito",
+    "Debates"
+   ]
+  },
+  {
+   "id": "c1",
+   "name": "C1",
+   "stage": "Domínio",
+   "words": 6500,
+   "desc": "Uso fluido e espontâneo.",
+   "units": [
+    "Registro formal",
+    "Expressões idiomáticas"
+   ]
+  },
+  {
+   "id": "c2",
+   "name": "C2",
+   "stage": "Domínio",
+   "words": 9000,
+   "desc": "Maestria.",
+   "units": [
+    "Nuance e estilo"
+   ]
+  }
+ ],
+ "grammar": [
+  [
+   "a1",
+   "Yo ___ estudiante.",
+   [
+    "soy",
+    "estoy",
+    "es"
+   ],
+   0,
+   "Profissão/identidade: ser."
+  ],
+  [
+   "a2",
+   "Ayer ___ al cine.",
+   [
+    "fui",
+    "iba",
+    "voy"
+   ],
+   0,
+   "Ação pontual no passado: pretérito indefinido."
+  ],
+  [
+   "b1",
+   "Espero que tú ___ bien.",
+   [
+    "estés",
+    "estás",
+    "estar"
+   ],
+   0,
+   "Esperar que + subjuntivo."
+  ],
+  [
+   "b2",
+   "Si tuviera dinero, ___ un coche.",
+   [
+    "compraría",
+    "compraré",
+    "compro"
+   ],
+   0,
+   "Si + imperfeito do subjuntivo, condicional."
+  ]
+ ],
+ "reading": [
+  {
+   "l": "a1",
+   "t": "Mi familia",
+   "x": "Me llamo Lucía. Vivo en Madrid con mis padres. Trabajo en una oficina y por la noche preparo la cena.",
+   "tr": "Me chamo Lucía. Moro em Madri com meus pais. Trabalho num escritório e à noite preparo o jantar.",
+   "qs": [
+    [
+     "¿Dónde trabaja Lucía?",
+     [
+      "En una oficina",
+      "En un hospital",
+      "En casa"
+     ],
+     0
+    ],
+    [
+     "¿Qué prepara por la noche?",
+     [
+      "La cena",
+      "El desayuno",
+      "La comida"
+     ],
+     0
+    ]
+   ]
+  }
+ ],
+ "writing": [
+  [
+   "a1",
+   "Eu me chamo Ana.",
+   [
+    "Me",
+    "llamo",
+    "Ana"
+   ]
+  ],
+  [
+   "a2",
+   "Ontem fui ao cinema.",
+   [
+    "Ayer",
+    "fui",
+    "al",
+    "cine"
+   ]
+  ]
+ ],
+ "acts": {
+  "a1": [
+   "Apresente-se em espanhol em voz alta",
+   "Liste 10 falsos cognatos e seus significados"
+  ],
+  "b1": [
+   "Escreva uma carta formal curta",
+   "Grave 1 minuto opinando sobre um tema"
+  ]
+ },
+ "deck": [
+  {
+   "l": "a1",
+   "w": "hola",
+   "r": "ˈo.la",
+   "m": "olá"
+  },
+  {
+   "l": "a1",
+   "w": "apellido",
+   "r": "a.peˈʎi.ðo",
+   "m": "sobrenome"
+  },
+  {
+   "l": "a1",
+   "w": "cena",
+   "r": "ˈθe.na",
+   "m": "jantar"
+  },
+  {
+   "l": "a1",
+   "w": "oficina",
+   "r": "o.fiˈθi.na",
+   "m": "escritório"
+  },
+  {
+   "l": "a2",
+   "w": "embarazada",
+   "r": "em.ba.ɾaˈθa.ða",
+   "m": "grávida"
+  },
+  {
+   "l": "a2",
+   "w": "exquisito",
+   "r": "eks.kiˈsi.to",
+   "m": "delicioso"
+  },
+  {
+   "l": "a2",
+   "w": "rato",
+   "r": "ˈra.to",
+   "m": "instante, momento"
+  },
+  {
+   "l": "a2",
+   "w": "borrar",
+   "r": "boˈrar",
+   "m": "apagar"
+  },
+  {
+   "l": "b1",
+   "w": "sitio",
+   "r": "ˈsi.tjo",
+   "m": "lugar"
+  },
+  {
+   "l": "b1",
+   "w": "polvo",
+   "r": "ˈpol.βo",
+   "m": "pó, poeira"
+  },
+  {
+   "l": "b2",
+   "w": "desarrollar",
+   "r": "de.sa.roˈʎar",
+   "m": "desenvolver"
+  },
+  {
+   "l": "b2",
+   "w": "aprovechar",
+   "r": "a.pɾo.βeˈtʃar",
+   "m": "aproveitar"
+  }
+ ]
+}

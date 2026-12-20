@@ -1,0 +1,18 @@
+{
+  "name": "trilha-idiomas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "App de estudos de idiomas com trilha HSK, repetição espaçada, exercícios e sincronização na nuvem.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  },
+  "dependencies": {
+    "firebase": "^13.5.1"
+  }
+}

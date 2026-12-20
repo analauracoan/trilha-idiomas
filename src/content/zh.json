@@ -1,0 +1,1483 @@
+{
+ "id": "zh",
+ "name": "Mandarim",
+ "exam": "HSK 3.0",
+ "speech": "zh-CN",
+ "join": "",
+ "logo": "学",
+ "tone": true,
+ "cjk": true,
+ "note": "O HSK 3.0 organiza a proficiência em 3 estágios e 9 níveis (1–3 elementar, 4–6 intermediário, 7–9 avançado). As metas de vocabulário abaixo são aproximadas (padrão de 2021) e servem para planejar; confira o syllabus oficial do CTI para a sua data de prova. O app traz uma amostra de palavras por nível: importe a lista completa em Ajustes para estudar tudo.",
+ "levels": [
+  {
+   "id": "hsk1",
+   "name": "HSK 1",
+   "stage": "Elementar",
+   "words": 500,
+   "desc": "Frases do dia a dia: apresentar-se, números, horas, família, comida. Domínio de pinyin e tons.",
+   "units": [
+    "Pinyin e tons",
+    "Cumprimentos e apresentações",
+    "Números, datas e horas",
+    "Família e pessoas",
+    "Comida e bebida",
+    "Lugares e direções",
+    "Frases com 是, 有, 在",
+    "Perguntas com 吗, 什么, 哪儿"
+   ]
+  },
+  {
+   "id": "hsk2",
+   "name": "HSK 2",
+   "stage": "Elementar",
+   "words": 1272,
+   "desc": "Rotina, compras, clima, saúde e transporte. Aspectos 了, 过, 着 e comparações.",
+   "units": [
+    "Rotina diária",
+    "Compras e preços",
+    "Clima e estações",
+    "Saúde e corpo",
+    "Transporte e viagens",
+    "Partículas 了, 过, 着",
+    "Complemento de grau 得",
+    "Comparações com 比"
+   ]
+  },
+  {
+   "id": "hsk3",
+   "name": "HSK 3",
+   "stage": "Elementar",
+   "words": 2245,
+   "desc": "Estudos, trabalho, opiniões. Estruturas 把 e 被, conectivos e textos curtos escritos à mão.",
+   "units": [
+    "Escola e estudos",
+    "Trabalho e escritório",
+    "Sentimentos e opiniões",
+    "Cidade e serviços",
+    "Estrutura 把",
+    "Voz passiva 被",
+    "Conectivos 不但…而且",
+    "越来越 e mudanças"
+   ]
+  },
+  {
+   "id": "hsk4",
+   "name": "HSK 4",
+   "stage": "Intermediário",
+   "words": 3245,
+   "desc": "Conversa fluida sobre temas gerais, textos médios e redações curtas.",
+   "units": [
+    "Sociedade e cultura",
+    "Meio ambiente",
+    "Carreira e entrevistas",
+    "Mídia e tecnologia",
+    "Conectivos concessivos",
+    "Complementos direcionais",
+    "Leitura de textos médios",
+    "Redação de 80–100 caracteres"
+   ]
+  },
+  {
+   "id": "hsk5",
+   "name": "HSK 5",
+   "stage": "Intermediário",
+   "words": 4316,
+   "desc": "Jornais, palestras e argumentação. Expressões idiomáticas frequentes.",
+   "units": [
+    "Economia e negócios",
+    "Ciência e saúde",
+    "Argumentação",
+    "Expressões idiomáticas comuns",
+    "Textos jornalísticos",
+    "Resumo escrito"
+   ]
+  },
+  {
+   "id": "hsk6",
+   "name": "HSK 6",
+   "stage": "Intermediário",
+   "words": 5456,
+   "desc": "Compreensão de textos complexos e expressão precisa em registro formal.",
+   "units": [
+    "Sociedade e políticas públicas (leitura)",
+    "Chengyu frequentes",
+    "Registro formal",
+    "Textos acadêmicos",
+    "Síntese e paráfrase"
+   ]
+  },
+  {
+   "id": "hsk79",
+   "name": "HSK 7–9",
+   "stage": "Avançado",
+   "words": 11092,
+   "desc": "Uso acadêmico e profissional: tradução, interpretação e debate. Prova única que certifica 7, 8 ou 9.",
+   "units": [
+    "Chinês acadêmico e profissional",
+    "Tradução e interpretação",
+    "Chengyu e literatura",
+    "Debates e apresentações"
+   ]
+  }
+ ],
+ "grammar": [
+  [
+   "hsk1",
+   "我___学生。",
+   [
+    "是",
+    "有",
+    "在"
+   ],
+   0,
+   "是 liga o sujeito a um substantivo: 我是学生 = eu sou estudante."
+  ],
+  [
+   "hsk1",
+   "你是中国人___？",
+   [
+    "吗",
+    "呢",
+    "吧"
+   ],
+   0,
+   "吗 no fim transforma a frase em pergunta de sim/não."
+  ],
+  [
+   "hsk1",
+   "我___喝咖啡。(não bebo)",
+   [
+    "不",
+    "没",
+    "别"
+   ],
+   0,
+   "不 nega hábitos, vontades e o presente/futuro."
+  ],
+  [
+   "hsk1",
+   "他___有哥哥。",
+   [
+    "没",
+    "不",
+    "别"
+   ],
+   0,
+   "有 é sempre negado com 没: 没有."
+  ],
+  [
+   "hsk1",
+   "这是我___书。",
+   [
+    "的",
+    "得",
+    "地"
+   ],
+   0,
+   "的 marca posse: 我的书 = meu livro."
+  ],
+  [
+   "hsk2",
+   "我去___北京。(já estive lá)",
+   [
+    "过",
+    "着",
+    "得"
+   ],
+   0,
+   "过 indica experiência: 我去过北京 = já fui a Pequim."
+  ],
+  [
+   "hsk2",
+   "他跑___很快。",
+   [
+    "得",
+    "的",
+    "地"
+   ],
+   0,
+   "得 introduz o complemento de grau depois do verbo."
+  ],
+  [
+   "hsk2",
+   "___下雨，___我没去。",
+   [
+    "因为…所以",
+    "虽然…但是",
+    "如果…就"
+   ],
+   0,
+   "Causa e consequência: 因为…所以."
+  ],
+  [
+   "hsk2",
+   "我比他___。",
+   [
+    "高",
+    "很高",
+    "非常高"
+   ],
+   0,
+   "Em comparações com 比 não se usa 很/非常 antes do adjetivo."
+  ],
+  [
+   "hsk3",
+   "请把门___。",
+   [
+    "关上",
+    "关",
+    "上关"
+   ],
+   0,
+   "Com 把 o verbo precisa de complemento: 关上."
+  ],
+  [
+   "hsk3",
+   "他___会说汉语，___会说英语。",
+   [
+    "不但…而且",
+    "因为…所以",
+    "只要…就"
+   ],
+   0,
+   "不但…而且 = não só… como também."
+  ],
+  [
+   "hsk3",
+   "我的手机___他拿走了。",
+   [
+    "被",
+    "把",
+    "给"
+   ],
+   0,
+   "被 marca a voz passiva: o celular foi levado por ele."
+  ],
+  [
+   "hsk3",
+   "天气___冷了。",
+   [
+    "越来越",
+    "越越",
+    "越来"
+   ],
+   0,
+   "越来越 + adjetivo = cada vez mais."
+  ],
+  [
+   "hsk4",
+   "___明天下雨，比赛也会照常进行。",
+   [
+    "即使",
+    "因为",
+    "所以"
+   ],
+   0,
+   "即使…也 = mesmo que… ainda assim."
+  ],
+  [
+   "hsk4",
+   "他___很累，___还是坚持学习。",
+   [
+    "虽然…但是",
+    "因为…所以",
+    "如果…就"
+   ],
+   0,
+   "Concessão: 虽然…但是."
+  ],
+  [
+   "hsk5",
+   "___你同意，我们___开始。",
+   [
+    "只要…就",
+    "只有…才",
+    "不管…都"
+   ],
+   0,
+   "只要…就 = desde que… então."
+  ],
+  [
+   "hsk5",
+   "___多难，我___要坚持。",
+   [
+    "不管…都",
+    "只要…就",
+    "因为…所以"
+   ],
+   0,
+   "不管…都 = não importa… sempre."
+  ],
+  [
+   "hsk6",
+   "与其在家等，___自己去找。",
+   [
+    "不如",
+    "而且",
+    "并且"
+   ],
+   0,
+   "与其…不如 = em vez de… é melhor."
+  ]
+ ],
+ "reading": [
+  {
+   "l": "hsk1",
+   "t": "王明",
+   "x": "我叫王明。我是学生。我有一个妹妹，她六岁。我们都喜欢吃苹果。",
+   "tr": "Eu me chamo Wang Ming. Sou estudante. Tenho uma irmã mais nova, ela tem seis anos. Nós dois gostamos de comer maçã.",
+   "qs": [
+    [
+     "王明是什么人？",
+     [
+      "学生",
+      "老师",
+      "医生"
+     ],
+     0
+    ],
+    [
+     "妹妹几岁？",
+     [
+      "六岁",
+      "七岁",
+      "十岁"
+     ],
+     0
+    ],
+    [
+     "他们喜欢吃什么？",
+     [
+      "苹果",
+      "米饭",
+      "茶"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "l": "hsk2",
+   "t": "星期六",
+   "x": "今天是星期六。早上我去跑步，然后和朋友一起喝茶。晚上我们准备去看电影，因为明天不用工作。",
+   "tr": "Hoje é sábado. De manhã vou correr e depois tomo chá com um amigo. À noite pretendemos ir ao cinema, porque amanhã não precisamos trabalhar.",
+   "qs": [
+    [
+     "早上他做什么？",
+     [
+      "跑步",
+      "唱歌",
+      "工作"
+     ],
+     0
+    ],
+    [
+     "为什么晚上去看电影？",
+     [
+      "明天不用工作",
+      "电影很便宜",
+      "朋友是老师"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "l": "hsk3",
+   "t": "准备考试",
+   "x": "小李最近在准备汉语考试。他每天早上练习听力，晚上复习生词。他觉得最重要的是坚持，因为语言需要慢慢积累。虽然有时候很累，但是他的水平越来越高了。",
+   "tr": "Xiao Li está se preparando para a prova de chinês. Todas as manhãs pratica compreensão auditiva e à noite revisa vocabulário novo. Ele acha que o mais importante é persistir, porque idioma se acumula aos poucos. Embora às vezes fique cansado, seu nível está cada vez melhor.",
+   "qs": [
+    [
+     "小李早上练习什么？",
+     [
+      "听力",
+      "写字",
+      "口语"
+     ],
+     0
+    ],
+    [
+     "他觉得什么最重要？",
+     [
+      "坚持",
+      "词典",
+      "休息"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "l": "hsk4",
+   "t": "学习方法",
+   "x": "很多人觉得学汉语很难，其实只要找到适合自己的方法，就能提高效率。比如，把生词放在句子里记，比单独记更容易理解。另外，和中国朋友交流也能增加信心。",
+   "tr": "Muita gente acha difícil aprender chinês; na verdade, basta encontrar o método certo para ganhar eficiência. Por exemplo, memorizar palavras novas dentro de frases é mais fácil de entender do que isoladas. Além disso, conversar com amigos chineses aumenta a confiança.",
+   "qs": [
+    [
+     "怎样记生词更容易？",
+     [
+      "放在句子里记",
+      "单独记",
+      "只看拼音"
+     ],
+     0
+    ],
+    [
+     "和中国朋友交流有什么好处？",
+     [
+      "增加信心",
+      "减少时间",
+      "不用复习"
+     ],
+     0
+    ]
+   ]
+  }
+ ],
+ "writing": [
+  [
+   "hsk1",
+   "Eu sou estudante.",
+   [
+    "我",
+    "是",
+    "学生"
+   ]
+  ],
+  [
+   "hsk1",
+   "Qual é o seu nome?",
+   [
+    "你",
+    "叫",
+    "什么",
+    "名字"
+   ]
+  ],
+  [
+   "hsk1",
+   "Eu gosto de beber chá.",
+   [
+    "我",
+    "喜欢",
+    "喝",
+    "茶"
+   ]
+  ],
+  [
+   "hsk1",
+   "Amanhã eu vou à escola.",
+   [
+    "明天",
+    "我",
+    "去",
+    "学校"
+   ]
+  ],
+  [
+   "hsk2",
+   "Eu já comi.",
+   [
+    "我",
+    "已经",
+    "吃饭",
+    "了"
+   ]
+  ],
+  [
+   "hsk2",
+   "Ele corre muito rápido.",
+   [
+    "他",
+    "跑",
+    "得",
+    "很快"
+   ]
+  ],
+  [
+   "hsk2",
+   "Eu sou mais alto que ele.",
+   [
+    "我",
+    "比",
+    "他",
+    "高"
+   ]
+  ],
+  [
+   "hsk3",
+   "Por favor, feche a porta.",
+   [
+    "请",
+    "把",
+    "门",
+    "关上"
+   ]
+  ],
+  [
+   "hsk3",
+   "O tempo está cada vez mais frio.",
+   [
+    "天气",
+    "越来越",
+    "冷",
+    "了"
+   ]
+  ],
+  [
+   "hsk4",
+   "Mesmo cansado, ele persiste nos estudos.",
+   [
+    "即使",
+    "很累",
+    "他",
+    "也",
+    "坚持",
+    "学习"
+   ]
+  ]
+ ],
+ "acts": {
+  "hsk1": [
+   "Apresente-se em voz alta: nome, idade e cidade (我叫…, 我…岁)",
+   "Cole etiquetas com hanzi em 5 objetos da sua casa",
+   "Escreva à mão os números de 1 a 10 em caracteres",
+   "Assista a 5 minutos de um vídeo infantil em mandarim",
+   "Treine os 4 tons com 妈 麻 马 骂 diante do espelho"
+  ],
+  "hsk2": [
+   "Descreva sua rotina de hoje em 5 frases",
+   "Grave 30 segundos falando do seu fim de semana e ouça de volta",
+   "Simule uma compra: pergunte o preço de 3 itens (多少钱？)",
+   "Escreva 3 frases comparando coisas com 比"
+  ],
+  "hsk3": [
+   "Escreva um diário de 80 caracteres sobre o seu dia",
+   "Leia uma história curta de leitura graduada",
+   "Reescreva 3 frases usando 把 e depois 被",
+   "Ouça um podcast lento e anote 5 palavras novas"
+  ],
+  "hsk4": [
+   "Resuma em voz alta um vídeo de 3 minutos",
+   "Escreva 100 caracteres dando sua opinião sobre um tema",
+   "Faça uma seção de simulado cronometrada",
+   "Troque mensagens com um parceiro de intercâmbio"
+  ],
+  "hsk5": [
+   "Leia uma notícia e escreva um resumo de 5 frases",
+   "Explique um assunto do seu trabalho em 2 minutos",
+   "Aprenda 3 chengyu e use cada um em uma frase"
+  ],
+  "hsk6": [
+   "Parafraseie um parágrafo de texto formal",
+   "Debata um tema por 5 minutos com um parceiro",
+   "Faça uma prova simulada completa"
+  ],
+  "hsk79": [
+   "Traduza um parágrafo técnico da sua área",
+   "Apresente um tema por 5 minutos sem roteiro",
+   "Leia um trecho literário e analise o vocabulário"
+  ]
+ },
+ "deck": [
+  {
+   "l": "hsk1",
+   "w": "你好",
+   "r": "nǐ hǎo",
+   "m": "olá",
+   "ex": "你好，我叫安娜。",
+   "exm": "Olá, eu me chamo Ana."
+  },
+  {
+   "l": "hsk1",
+   "w": "谢谢",
+   "r": "xièxie",
+   "m": "obrigado(a)"
+  },
+  {
+   "l": "hsk1",
+   "w": "再见",
+   "r": "zàijiàn",
+   "m": "tchau, até logo"
+  },
+  {
+   "l": "hsk1",
+   "w": "我",
+   "r": "wǒ",
+   "m": "eu"
+  },
+  {
+   "l": "hsk1",
+   "w": "你",
+   "r": "nǐ",
+   "m": "você"
+  },
+  {
+   "l": "hsk1",
+   "w": "他",
+   "r": "tā",
+   "m": "ele"
+  },
+  {
+   "l": "hsk1",
+   "w": "她",
+   "r": "tā",
+   "m": "ela"
+  },
+  {
+   "l": "hsk1",
+   "w": "我们",
+   "r": "wǒmen",
+   "m": "nós"
+  },
+  {
+   "l": "hsk1",
+   "w": "是",
+   "r": "shì",
+   "m": "ser",
+   "ex": "我是学生。",
+   "exm": "Eu sou estudante."
+  },
+  {
+   "l": "hsk1",
+   "w": "不",
+   "r": "bù",
+   "m": "não",
+   "ex": "我不喝咖啡。",
+   "exm": "Eu não bebo café."
+  },
+  {
+   "l": "hsk1",
+   "w": "有",
+   "r": "yǒu",
+   "m": "ter, haver",
+   "ex": "我有一个妹妹。",
+   "exm": "Eu tenho uma irmã mais nova."
+  },
+  {
+   "l": "hsk1",
+   "w": "没有",
+   "r": "méiyǒu",
+   "m": "não ter"
+  },
+  {
+   "l": "hsk1",
+   "w": "叫",
+   "r": "jiào",
+   "m": "chamar-se",
+   "ex": "你叫什么名字？",
+   "exm": "Qual é o seu nome?"
+  },
+  {
+   "l": "hsk1",
+   "w": "名字",
+   "r": "míngzi",
+   "m": "nome"
+  },
+  {
+   "l": "hsk1",
+   "w": "中国",
+   "r": "Zhōngguó",
+   "m": "China"
+  },
+  {
+   "l": "hsk1",
+   "w": "人",
+   "r": "rén",
+   "m": "pessoa"
+  },
+  {
+   "l": "hsk1",
+   "w": "学生",
+   "r": "xuésheng",
+   "m": "estudante"
+  },
+  {
+   "l": "hsk1",
+   "w": "老师",
+   "r": "lǎoshī",
+   "m": "professor(a)"
+  },
+  {
+   "l": "hsk1",
+   "w": "朋友",
+   "r": "péngyou",
+   "m": "amigo(a)"
+  },
+  {
+   "l": "hsk1",
+   "w": "妈妈",
+   "r": "māma",
+   "m": "mãe"
+  },
+  {
+   "l": "hsk1",
+   "w": "爸爸",
+   "r": "bàba",
+   "m": "pai"
+  },
+  {
+   "l": "hsk1",
+   "w": "一",
+   "r": "yī",
+   "m": "um"
+  },
+  {
+   "l": "hsk1",
+   "w": "二",
+   "r": "èr",
+   "m": "dois"
+  },
+  {
+   "l": "hsk1",
+   "w": "三",
+   "r": "sān",
+   "m": "três"
+  },
+  {
+   "l": "hsk1",
+   "w": "十",
+   "r": "shí",
+   "m": "dez"
+  },
+  {
+   "l": "hsk1",
+   "w": "几",
+   "r": "jǐ",
+   "m": "quantos (até ~10)"
+  },
+  {
+   "l": "hsk1",
+   "w": "多少",
+   "r": "duōshao",
+   "m": "quanto, quantos"
+  },
+  {
+   "l": "hsk1",
+   "w": "钱",
+   "r": "qián",
+   "m": "dinheiro",
+   "ex": "这个多少钱？",
+   "exm": "Quanto custa isto?"
+  },
+  {
+   "l": "hsk1",
+   "w": "吃",
+   "r": "chī",
+   "m": "comer"
+  },
+  {
+   "l": "hsk1",
+   "w": "喝",
+   "r": "hē",
+   "m": "beber"
+  },
+  {
+   "l": "hsk1",
+   "w": "水",
+   "r": "shuǐ",
+   "m": "água"
+  },
+  {
+   "l": "hsk1",
+   "w": "茶",
+   "r": "chá",
+   "m": "chá"
+  },
+  {
+   "l": "hsk1",
+   "w": "米饭",
+   "r": "mǐfàn",
+   "m": "arroz cozido"
+  },
+  {
+   "l": "hsk1",
+   "w": "苹果",
+   "r": "píngguǒ",
+   "m": "maçã"
+  },
+  {
+   "l": "hsk1",
+   "w": "去",
+   "r": "qù",
+   "m": "ir",
+   "ex": "我去学校。",
+   "exm": "Eu vou para a escola."
+  },
+  {
+   "l": "hsk1",
+   "w": "来",
+   "r": "lái",
+   "m": "vir"
+  },
+  {
+   "l": "hsk1",
+   "w": "看",
+   "r": "kàn",
+   "m": "ver, olhar, ler"
+  },
+  {
+   "l": "hsk1",
+   "w": "说",
+   "r": "shuō",
+   "m": "falar"
+  },
+  {
+   "l": "hsk1",
+   "w": "学习",
+   "r": "xuéxí",
+   "m": "estudar"
+  },
+  {
+   "l": "hsk1",
+   "w": "工作",
+   "r": "gōngzuò",
+   "m": "trabalho, trabalhar"
+  },
+  {
+   "l": "hsk1",
+   "w": "今天",
+   "r": "jīntiān",
+   "m": "hoje"
+  },
+  {
+   "l": "hsk1",
+   "w": "明天",
+   "r": "míngtiān",
+   "m": "amanhã"
+  },
+  {
+   "l": "hsk1",
+   "w": "昨天",
+   "r": "zuótiān",
+   "m": "ontem"
+  },
+  {
+   "l": "hsk1",
+   "w": "现在",
+   "r": "xiànzài",
+   "m": "agora"
+  },
+  {
+   "l": "hsk1",
+   "w": "家",
+   "r": "jiā",
+   "m": "casa, família"
+  },
+  {
+   "l": "hsk1",
+   "w": "学校",
+   "r": "xuéxiào",
+   "m": "escola"
+  },
+  {
+   "l": "hsk1",
+   "w": "好",
+   "r": "hǎo",
+   "m": "bom, bem"
+  },
+  {
+   "l": "hsk1",
+   "w": "大",
+   "r": "dà",
+   "m": "grande"
+  },
+  {
+   "l": "hsk1",
+   "w": "小",
+   "r": "xiǎo",
+   "m": "pequeno"
+  },
+  {
+   "l": "hsk1",
+   "w": "喜欢",
+   "r": "xǐhuan",
+   "m": "gostar",
+   "ex": "我喜欢喝茶。",
+   "exm": "Eu gosto de beber chá."
+  },
+  {
+   "l": "hsk1",
+   "w": "想",
+   "r": "xiǎng",
+   "m": "querer, pensar"
+  },
+  {
+   "l": "hsk1",
+   "w": "哪儿",
+   "r": "nǎr",
+   "m": "onde"
+  },
+  {
+   "l": "hsk1",
+   "w": "什么",
+   "r": "shénme",
+   "m": "o quê"
+  },
+  {
+   "l": "hsk1",
+   "w": "谁",
+   "r": "shéi",
+   "m": "quem"
+  },
+  {
+   "l": "hsk2",
+   "w": "因为",
+   "r": "yīnwèi",
+   "m": "porque"
+  },
+  {
+   "l": "hsk2",
+   "w": "所以",
+   "r": "suǒyǐ",
+   "m": "por isso"
+  },
+  {
+   "l": "hsk2",
+   "w": "但是",
+   "r": "dànshì",
+   "m": "mas"
+  },
+  {
+   "l": "hsk2",
+   "w": "已经",
+   "r": "yǐjīng",
+   "m": "já",
+   "ex": "我已经吃饭了。",
+   "exm": "Eu já comi."
+  },
+  {
+   "l": "hsk2",
+   "w": "觉得",
+   "r": "juéde",
+   "m": "achar, sentir"
+  },
+  {
+   "l": "hsk2",
+   "w": "知道",
+   "r": "zhīdào",
+   "m": "saber"
+  },
+  {
+   "l": "hsk2",
+   "w": "可以",
+   "r": "kěyǐ",
+   "m": "poder (permissão)"
+  },
+  {
+   "l": "hsk2",
+   "w": "希望",
+   "r": "xīwàng",
+   "m": "esperar, desejar"
+  },
+  {
+   "l": "hsk2",
+   "w": "准备",
+   "r": "zhǔnbèi",
+   "m": "preparar"
+  },
+  {
+   "l": "hsk2",
+   "w": "旅游",
+   "r": "lǚyóu",
+   "m": "viajar a passeio"
+  },
+  {
+   "l": "hsk2",
+   "w": "机场",
+   "r": "jīchǎng",
+   "m": "aeroporto"
+  },
+  {
+   "l": "hsk2",
+   "w": "公司",
+   "r": "gōngsī",
+   "m": "empresa"
+  },
+  {
+   "l": "hsk2",
+   "w": "身体",
+   "r": "shēntǐ",
+   "m": "corpo, saúde"
+  },
+  {
+   "l": "hsk2",
+   "w": "运动",
+   "r": "yùndòng",
+   "m": "esporte, exercício"
+  },
+  {
+   "l": "hsk2",
+   "w": "跑步",
+   "r": "pǎobù",
+   "m": "correr"
+  },
+  {
+   "l": "hsk2",
+   "w": "唱歌",
+   "r": "chànggē",
+   "m": "cantar"
+  },
+  {
+   "l": "hsk2",
+   "w": "快乐",
+   "r": "kuàilè",
+   "m": "feliz"
+  },
+  {
+   "l": "hsk2",
+   "w": "时间",
+   "r": "shíjiān",
+   "m": "tempo"
+  },
+  {
+   "l": "hsk2",
+   "w": "早上",
+   "r": "zǎoshang",
+   "m": "manhã"
+  },
+  {
+   "l": "hsk2",
+   "w": "晚上",
+   "r": "wǎnshang",
+   "m": "noite"
+  },
+  {
+   "l": "hsk2",
+   "w": "颜色",
+   "r": "yánsè",
+   "m": "cor"
+  },
+  {
+   "l": "hsk2",
+   "w": "红",
+   "r": "hóng",
+   "m": "vermelho"
+  },
+  {
+   "l": "hsk2",
+   "w": "新",
+   "r": "xīn",
+   "m": "novo"
+  },
+  {
+   "l": "hsk2",
+   "w": "便宜",
+   "r": "piányi",
+   "m": "barato"
+  },
+  {
+   "l": "hsk2",
+   "w": "贵",
+   "r": "guì",
+   "m": "caro"
+  },
+  {
+   "l": "hsk2",
+   "w": "送",
+   "r": "sòng",
+   "m": "presentear, entregar"
+  },
+  {
+   "l": "hsk2",
+   "w": "找",
+   "r": "zhǎo",
+   "m": "procurar"
+  },
+  {
+   "l": "hsk2",
+   "w": "等",
+   "r": "děng",
+   "m": "esperar"
+  },
+  {
+   "l": "hsk2",
+   "w": "帮助",
+   "r": "bāngzhù",
+   "m": "ajudar"
+  },
+  {
+   "l": "hsk2",
+   "w": "问题",
+   "r": "wèntí",
+   "m": "pergunta, problema"
+  },
+  {
+   "l": "hsk2",
+   "w": "考试",
+   "r": "kǎoshì",
+   "m": "prova, exame"
+  },
+  {
+   "l": "hsk3",
+   "w": "努力",
+   "r": "nǔlì",
+   "m": "esforçar-se",
+   "ex": "他学习很努力。",
+   "exm": "Ele estuda com muito esforço."
+  },
+  {
+   "l": "hsk3",
+   "w": "认真",
+   "r": "rènzhēn",
+   "m": "dedicado, sério"
+  },
+  {
+   "l": "hsk3",
+   "w": "简单",
+   "r": "jiǎndān",
+   "m": "simples"
+  },
+  {
+   "l": "hsk3",
+   "w": "重要",
+   "r": "zhòngyào",
+   "m": "importante"
+  },
+  {
+   "l": "hsk3",
+   "w": "环境",
+   "r": "huánjìng",
+   "m": "ambiente"
+  },
+  {
+   "l": "hsk3",
+   "w": "文化",
+   "r": "wénhuà",
+   "m": "cultura"
+  },
+  {
+   "l": "hsk3",
+   "w": "历史",
+   "r": "lìshǐ",
+   "m": "história"
+  },
+  {
+   "l": "hsk3",
+   "w": "关心",
+   "r": "guānxīn",
+   "m": "preocupar-se com"
+  },
+  {
+   "l": "hsk3",
+   "w": "决定",
+   "r": "juédìng",
+   "m": "decidir"
+  },
+  {
+   "l": "hsk3",
+   "w": "解决",
+   "r": "jiějué",
+   "m": "resolver"
+  },
+  {
+   "l": "hsk3",
+   "w": "办法",
+   "r": "bànfǎ",
+   "m": "jeito, solução"
+  },
+  {
+   "l": "hsk3",
+   "w": "经常",
+   "r": "jīngcháng",
+   "m": "frequentemente"
+  },
+  {
+   "l": "hsk3",
+   "w": "一般",
+   "r": "yìbān",
+   "m": "geralmente"
+  },
+  {
+   "l": "hsk3",
+   "w": "其实",
+   "r": "qíshí",
+   "m": "na verdade"
+  },
+  {
+   "l": "hsk3",
+   "w": "应该",
+   "r": "yīnggāi",
+   "m": "dever (moral)"
+  },
+  {
+   "l": "hsk3",
+   "w": "需要",
+   "r": "xūyào",
+   "m": "precisar"
+  },
+  {
+   "l": "hsk3",
+   "w": "发现",
+   "r": "fāxiàn",
+   "m": "descobrir, perceber"
+  },
+  {
+   "l": "hsk3",
+   "w": "练习",
+   "r": "liànxí",
+   "m": "praticar, exercício"
+  },
+  {
+   "l": "hsk3",
+   "w": "成绩",
+   "r": "chéngjì",
+   "m": "nota, resultado"
+  },
+  {
+   "l": "hsk3",
+   "w": "水平",
+   "r": "shuǐpíng",
+   "m": "nível"
+  },
+  {
+   "l": "hsk3",
+   "w": "句子",
+   "r": "jùzi",
+   "m": "frase"
+  },
+  {
+   "l": "hsk3",
+   "w": "词典",
+   "r": "cídiǎn",
+   "m": "dicionário"
+  },
+  {
+   "l": "hsk3",
+   "w": "城市",
+   "r": "chéngshì",
+   "m": "cidade"
+  },
+  {
+   "l": "hsk3",
+   "w": "地铁",
+   "r": "dìtiě",
+   "m": "metrô"
+  },
+  {
+   "l": "hsk3",
+   "w": "健康",
+   "r": "jiànkāng",
+   "m": "saudável, saúde"
+  },
+  {
+   "l": "hsk4",
+   "w": "经验",
+   "r": "jīngyàn",
+   "m": "experiência"
+  },
+  {
+   "l": "hsk4",
+   "w": "提高",
+   "r": "tígāo",
+   "m": "melhorar, elevar",
+   "ex": "我想提高汉语水平。",
+   "exm": "Quero melhorar meu nível de chinês."
+  },
+  {
+   "l": "hsk4",
+   "w": "交流",
+   "r": "jiāoliú",
+   "m": "comunicar-se, intercâmbio"
+  },
+  {
+   "l": "hsk4",
+   "w": "保护",
+   "r": "bǎohù",
+   "m": "proteger"
+  },
+  {
+   "l": "hsk4",
+   "w": "计划",
+   "r": "jìhuà",
+   "m": "plano, planejar"
+  },
+  {
+   "l": "hsk4",
+   "w": "积累",
+   "r": "jīlěi",
+   "m": "acumular"
+  },
+  {
+   "l": "hsk4",
+   "w": "理解",
+   "r": "lǐjiě",
+   "m": "compreender"
+  },
+  {
+   "l": "hsk4",
+   "w": "压力",
+   "r": "yālì",
+   "m": "pressão"
+  },
+  {
+   "l": "hsk4",
+   "w": "效率",
+   "r": "xiàolǜ",
+   "m": "eficiência"
+  },
+  {
+   "l": "hsk4",
+   "w": "态度",
+   "r": "tàidu",
+   "m": "atitude"
+  },
+  {
+   "l": "hsk4",
+   "w": "信心",
+   "r": "xìnxīn",
+   "m": "confiança"
+  },
+  {
+   "l": "hsk4",
+   "w": "坚持",
+   "r": "jiānchí",
+   "m": "persistir"
+  },
+  {
+   "l": "hsk4",
+   "w": "适应",
+   "r": "shìyìng",
+   "m": "adaptar-se"
+  },
+  {
+   "l": "hsk4",
+   "w": "即使",
+   "r": "jíshǐ",
+   "m": "mesmo que"
+  },
+  {
+   "l": "hsk4",
+   "w": "尽管",
+   "r": "jǐnguǎn",
+   "m": "embora"
+  },
+  {
+   "l": "hsk5",
+   "w": "目标",
+   "r": "mùbiāo",
+   "m": "objetivo, meta"
+  },
+  {
+   "l": "hsk5",
+   "w": "资料",
+   "r": "zīliào",
+   "m": "material, dados"
+  },
+  {
+   "l": "hsk5",
+   "w": "概括",
+   "r": "gàikuò",
+   "m": "resumir"
+  },
+  {
+   "l": "hsk5",
+   "w": "观点",
+   "r": "guāndiǎn",
+   "m": "ponto de vista"
+  },
+  {
+   "l": "hsk5",
+   "w": "具体",
+   "r": "jùtǐ",
+   "m": "concreto, específico"
+  },
+  {
+   "l": "hsk5",
+   "w": "促进",
+   "r": "cùjìn",
+   "m": "promover"
+  },
+  {
+   "l": "hsk5",
+   "w": "逐渐",
+   "r": "zhújiàn",
+   "m": "gradualmente"
+  },
+  {
+   "l": "hsk5",
+   "w": "避免",
+   "r": "bìmiǎn",
+   "m": "evitar"
+  },
+  {
+   "l": "hsk5",
+   "w": "总之",
+   "r": "zǒngzhī",
+   "m": "em suma"
+  },
+  {
+   "l": "hsk5",
+   "w": "彼此",
+   "r": "bǐcǐ",
+   "m": "um ao outro"
+  },
+  {
+   "l": "hsk6",
+   "w": "潜力",
+   "r": "qiánlì",
+   "m": "potencial"
+  },
+  {
+   "l": "hsk6",
+   "w": "借鉴",
+   "r": "jièjiàn",
+   "m": "tomar como referência"
+  },
+  {
+   "l": "hsk6",
+   "w": "显著",
+   "r": "xiǎnzhù",
+   "m": "notável, significativo"
+  },
+  {
+   "l": "hsk6",
+   "w": "深刻",
+   "r": "shēnkè",
+   "m": "profundo"
+  },
+  {
+   "l": "hsk6",
+   "w": "权衡",
+   "r": "quánhéng",
+   "m": "ponderar"
+  },
+  {
+   "l": "hsk6",
+   "w": "举足轻重",
+   "r": "jǔzú-qīngzhòng",
+   "m": "de importância decisiva"
+  },
+  {
+   "l": "hsk6",
+   "w": "与时俱进",
+   "r": "yǔshí-jùjìn",
+   "m": "acompanhar os tempos"
+  },
+  {
+   "l": "hsk79",
+   "w": "相辅相成",
+   "r": "xiāngfǔ-xiāngchéng",
+   "m": "complementar-se mutuamente"
+  },
+  {
+   "l": "hsk79",
+   "w": "不言而喻",
+   "r": "bùyán'éryù",
+   "m": "evidente, óbvio"
+  },
+  {
+   "l": "hsk79",
+   "w": "层出不穷",
+   "r": "céngchū-bùqióng",
+   "m": "surgir sem parar"
+  },
+  {
+   "l": "hsk79",
+   "w": "迫在眉睫",
+   "r": "pòzàiméijié",
+   "m": "urgentíssimo, iminente"
+  }
+ ]
+}

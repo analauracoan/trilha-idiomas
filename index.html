@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trilha de idiomas</title>
+<meta name="description" content="Estudos de idiomas com trilha HSK, flashcards com repetição espaçada, exercícios, metas e progresso.">
+<meta name="theme-color" content="#d7261e">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&display=swap">
+<link rel="stylesheet" href="./src/styles/main.css">
+</head>
+<body>
+
+
+<header class="top"><div class="wrap">
+  <div class="logo han" id="logo">学</div>
+  <div class="brand"><b>Trilha de idiomas</b><span id="sub">Mandarim · HSK 3.0</span></div>
+  <label class="small" for="langSel" style="opacity:.9">Idioma</label>
+  <select id="langSel" aria-label="Idioma em estudo"></select>
+  <span class="chip" id="streakChip">0 dias seguidos</span>
+  <a class="chip" id="syncChip" href="#ajustes">Só neste aparelho</a>
+</div></header>
+<nav class="tabs" aria-label="Seções"><div class="wrap scroll" id="tabs">
+  <a href="#hoje">Hoje</a><a href="#trilha">Trilha</a><a href="#plano">Plano</a><a href="#cartoes">Flashcards</a><a href="#praticar">Praticar</a><a href="#progresso">Progresso</a><a href="#ajustes">Ajustes</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="v-hoje">
+  <div class="today">
+    <div class="ringbox">
+      <div><h3 style="margin:0">Meta de hoje</h3><div class="small" style="opacity:.75" id="todayDate"></div></div>
+      <div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="rgba(127,127,127,.3)" stroke-width="12"/><circle id="ringArc" cx="60" cy="60" r="52" fill="none" stroke="#d7261e" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 327"/></svg>
+        <div class="c"><div><b id="ringPct">0%</b><div class="small" style="opacity:.75" id="ringMin">0 de 45 min</div></div></div></div>
+      <div class="mini"><div><b id="mRev">0</b><span class="small">revisões</span></div><div><b id="mNew">0</b><span class="small">novas</span></div><div><b id="mEx">0</b><span class="small">exercícios</span></div></div>
+    </div>
+    <div>
+      <h2 id="hello">Bom estudo</h2>
+      <p class="mute" id="todayFocus"></p>
+      <div class="tasks" id="taskList"></div>
+      <div class="row" style="margin-top:14px">
+        <label for="extMin" class="small mute">Estudou fora do app?</label>
+        <input id="extMin" type="number" min="1" max="300" placeholder="minutos" style="width:120px">
+        <button id="extAdd">Registrar</button>
+      </div>
+    </div>
+  </div>
+  <h3 style="margin-top:32px">Sua semana</h3>
+  <div class="week" id="weekStrip"></div>
+</section>
+
+<section id="v-trilha">
+  <h2>Trilha <span id="trExam"></span></h2>
+  <p class="mute" id="trNote" style="max-width:70ch"></p>
+  <div class="path" id="path"></div>
+</section>
+
+<section id="v-plano">
+  <h2>Plano de estudos personalizado</h2>
+  <div class="plan">
+    <form class="card form" id="planForm">
+      <label for="pCur">Nível em que você está agora</label><select id="pCur"></select>
+      <label for="pTarget">Nível que quer atingir</label><select id="pTarget"></select>
+      <label for="pExam">Data da prova</label><input type="date" id="pExam">
+      <label for="pMin">Minutos por dia: <span id="pMinV">45</span></label><input type="range" id="pMin" min="10" max="180" step="5">
+      <label for="pDays">Dias de estudo por semana</label>
+      <select id="pDays"><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select>
+      <span style="font-weight:600;font-size:14px">Habilidades prioritárias</span>
+      <div class="chips" id="pFocus"></div>
+      <button class="pri" type="submit">Aplicar como metas diárias</button>
+      <span class="small mute" id="planMsg"></span>
+    </form>
+    <div>
+      <div class="kpis" id="planKpis"></div>
+      <h3 style="margin-top:22px">Linha do tempo até a prova</h3><div class="tl" id="planTl"></div><div class="small mute" id="planTlNote"></div>
+      <h3 style="margin-top:22px">Sessão diária sugerida</h3><div id="planSplit"></div>
+      <h3 style="margin-top:22px">Fases</h3><div id="planPhases" class="small"></div>
+    </div>
+  </div>
+</section>
+
+<section id="v-cartoes">
+  <div class="fcwrap">
+    <div class="row" style="justify-content:space-between"><h2 style="margin:0">Flashcards</h2>
+      <div class="row"><label for="fcMode" class="small mute">Frente</label><select id="fcMode" style="width:auto"><option value="w">Palavra</option><option value="m">Significado</option></select></div></div>
+    <p class="mute small" id="fcInfo"></p>
+    <div class="bar" style="margin-bottom:14px"><i id="fcProg" style="width:0"></i></div>
+    <div id="fcBox"></div>
+    <p class="small mute" style="text-align:center;margin-top:16px">Atalhos: espaço vira o cartão · 1 a 4 avaliam · O app agenda a próxima revisão pelo algoritmo SM-2.</p>
+  </div>
+</section>
+
+<section id="v-praticar">
+  <div id="exHome">
+    <div class="row" style="justify-content:space-between"><h2 style="margin:0">Praticar</h2>
+      <div class="row"><label for="exLvl" class="small mute">Nível</label><select id="exLvl" style="width:auto"></select></div></div>
+    <p class="mute" id="exHint"></p>
+    <div class="skills" id="skillGrid"></div>
+    <h3 style="margin-top:30px">Atividades práticas deste nível</h3>
+    <div class="tasks" id="actList"></div>
+  </div>
+  <div class="ex" id="exRun" hidden></div>
+</section>
+
+<section id="v-progresso">
+  <h2 id="progTitle">Seu progresso</h2>
+  <div class="pk" id="progKpis"></div>
+  <div class="two">
+    <div class="card"><h3>Minutos nos últimos 14 dias</h3><div class="cols" id="cols"></div><p class="small mute" style="margin-top:28px">Linha tracejada = meta diária. Vermelho = abaixo da meta.</p></div>
+    <div class="card"><h3>Constância (16 semanas)</h3><div class="heat" id="heat"></div><p class="small mute">Quanto mais escuro, mais perto da meta.</p></div>
+  </div>
+  <div class="two">
+    <div class="card"><h3>Precisão por habilidade</h3><div id="skillBars"></div></div>
+    <div class="card"><h3>Vocabulário por nível</h3><div id="lvlBars"></div><h3 style="margin-top:16px">Estado dos cartões</h3><div class="stackbar" id="cardStack"></div><div class="small" id="cardLegend"></div></div>
+  </div>
+</section>
+
+<section id="v-ajustes">
+  <h2>Ajustes</h2>
+  <div class="set">
+    <div class="card" id="acct"><h3>Conta e sincronização</h3>
+      <p class="small mute" id="syncMsg">Salvo neste navegador.</p>
+      <form id="loginForm" class="form" hidden>
+        <label for="loginEmail">Seu e-mail</label>
+        <input id="loginEmail" type="email" autocomplete="email" required placeholder="voce@exemplo.com">
+        <button class="pri" type="submit" id="loginSubmit">Receber link de acesso</button>
+        <span class="small mute">Você recebe um link por e-mail; ao abrir, o progresso passa a ser salvo na nuvem e aparece em qualquer aparelho.</span>
+        <button type="button" id="googleBtn">Entrar com Google</button>
+      </form>
+      <div id="loggedBox" hidden>
+        <p>Conectada como <b id="userEmail"></b></p>
+        <div class="row"><button id="syncNow">Sincronizar agora</button><button id="logoutBtn">Sair</button></div>
+      </div>
+      <p class="small" id="loginMsg"></p>
+    </div>
+    <div class="card"><h3>Lembretes</h3>
+      <p class="small mute">Avisam na hora marcada enquanto o app estiver aberto (e no navegador, se você permitir notificações).</p>
+      <div id="remList"></div>
+      <div class="row"><button id="remAdd">Adicionar horário</button><button id="notifBtn">Permitir notificações</button></div>
+      <p class="small mute" id="notifMsg"></p>
+      <p class="small mute">Para ser avisada mesmo com o app fechado, baixe os lembretes e importe na agenda do celular (Google Agenda, Apple Calendário, Outlook).</p>
+      <button id="icsBtn">Baixar lembretes para a agenda (.ics)</button>
+    </div>
+    <div class="card"><h3>Áudio e cartões</h3>
+      <label for="rate" class="small">Velocidade da voz: <span id="rateV"></span></label><input id="rate" type="range" min="0.5" max="1.2" step="0.05">
+      <p class="small mute" id="voiceMsg"></p>
+      <label for="newCap" class="small">Cartões novos por dia</label><input id="newCap" type="number" min="0" max="100">
+      <label for="exGoal" class="small" style="display:block;margin-top:10px">Sessões de exercícios por dia</label><input id="exGoal" type="number" min="0" max="10">
+    </div>
+    <div class="card"><h3>Outros idiomas e exames</h3>
+      <p class="small mute">Cada idioma tem trilha, cartões e progresso próprios. Para criar um novo (ou carregar a lista completa de vocabulário do HSK), cole um pacote JSON no modelo abaixo.</p>
+      <textarea id="packIn" aria-label="Pacote JSON de idioma" placeholder='{"id":"fr","name":"Francês","exam":"DELF/DALF",...}'></textarea>
+      <div class="row" style="margin-top:8px"><button class="pri" id="packAdd">Importar pacote</button><button id="packTpl">Baixar modelo</button></div>
+      <label class="small" for="packFile" style="display:block;margin-top:10px">Ou envie um arquivo .json</label><input id="packFile" type="file" accept=".json,application/json">
+      <p class="small mute" id="packMsg"></p>
+    </div>
+    <div class="card"><h3>Backup do progresso</h3>
+      <p class="small mute">Baixe um arquivo com todo o seu progresso, de todos os idiomas, e restaure quando quiser.</p>
+      <div class="row"><button id="bkDown">Baixar backup</button><label class="small" for="bkFile">Restaurar de arquivo</label><input id="bkFile" type="file" accept=".json,application/json" style="width:auto"></div>
+      <div class="row" style="margin-top:14px"><button id="resetBtn">Zerar progresso deste idioma</button></div>
+      <p class="small mute" id="bkMsg"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<div id="toast" role="status"><span id="toastTx"></span><button id="toastBtn" hidden>Começar</button></div>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
